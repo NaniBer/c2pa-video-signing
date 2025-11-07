@@ -1,0 +1,17 @@
+{
+  "claim_generator": "YourApp/1.0",
+  "assertions": [
+    {
+      "label": "c2pa.created_with",
+      "data": { "name": "AI model/tool name" }
+    },
+    {
+      "label": "stds.iptc",
+      "data": {
+        "title": "Sample AI Video",
+        "creator": "Org Name",
+        "description": "AI-generated test video"
+      }
+    }
+  ]
+}
